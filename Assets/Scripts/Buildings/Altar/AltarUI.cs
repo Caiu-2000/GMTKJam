@@ -15,7 +15,7 @@ public class AltarUI : MonoBehaviour
     {
         if (player == null) player = GeneralHandler.Instance.GetPlayer();
         resourcesCheck = CheckResources(nextUpgrade);
-        if (Keyboard.current.tKey.wasPressedThisFrame && nextUpgrade < maxUpgrade && resourcesCheck)
+        if (Keyboard.current.yKey.wasPressedThisFrame && nextUpgrade < maxUpgrade && resourcesCheck)
         {
             if (nextUpgrade == 0)
             {

@@ -57,24 +57,22 @@ public class GeneralHandler : MonoBehaviour
 
     private void Update()
     {
-#if UNITY_EDITOR
         // Detecta las teclas del teclado numérico (Numpad) o los números del teclado principal
-        if (Keyboard.current.numpad4Key.wasPressedThisFrame)
-            {
-            print("Dash");
-                TurnDashOn();
-            }
-            else if (Keyboard.current.numpad5Key.wasPressedThisFrame)
-            {
-            print("Dam");
-            ImprovedBasics();
-            }
-            else if (Keyboard.current.numpad6Key.wasPressedThisFrame)
-            {
-            print("Regen");
-            TurnOnReneration();
-            }
-#endif
+        //if (Keyboard.current.numpad4Key.wasPressedThisFrame)
+        //    {
+        //    print("Dash");
+        //        TurnDashOn();
+        //    }
+        //    else if (Keyboard.current.numpad5Key.wasPressedThisFrame)
+        //    {
+        //    print("Dam");
+        //    ImprovedBasics();
+        //    }
+        //    else if (Keyboard.current.numpad6Key.wasPressedThisFrame)
+        //    {
+        //    print("Regen");
+        //    TurnOnReneration();
+        //    }
     }
 
 

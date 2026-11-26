@@ -18,11 +18,11 @@ public class AnvilBuild : MonoBehaviour
             panel.SetActive(false);
             SoundManager.instance.Play(SoundTypes.Construccion);
         }
-        if (Keyboard.current.numpad9Key.wasPressedThisFrame)
-        {
-            player.inventory.AddGold(5);
-            player.inventory.AddLootOjo(5);
-            player.inventory.AddLootEspectro(5);
-        }
+        //if (Keyboard.current.numpad9Key.wasPressedThisFrame)
+        //{
+        //    player.inventory.AddGold(5);
+        //    player.inventory.AddLootOjo(5);
+        //    player.inventory.AddLootEspectro(5);
+        //}
     }
 }
